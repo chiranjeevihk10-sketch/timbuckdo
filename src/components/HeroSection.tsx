@@ -1,3 +1,4 @@
+
 import { motion, useScroll, useTransform } from 'framer-motion';
 import { useRef } from 'react';
 
@@ -109,9 +110,17 @@ export const HeroSection = () => {
             transition={{ duration: 1, delay: 0.5 }}
           >
             <div className="h-px w-24 bg-gradient-to-r from-transparent via-white/40 to-transparent mx-auto mb-2" />
+
             <p className="text-xs sm:text-lg md:text-2xl text-white/90 font-luxury tracking-widest uppercase leading-relaxed drop-shadow-md">
-              An Inter‑University Fest celebrating <br className="hidden sm:block"/>
-              <span className="text-primary font-bold">talent</span> & <span className="text-secondary font-bold">creativity</span>
+              <span className="block">Chiranjeevi</span>
+
+              <span className="text-primary font-bold inline-block mt-2">
+                Bug
+              </span>
+
+              <span className="text-secondary font-bold inline-block mt-2 ml-6 sm:ml-8">
+                Tester
+              </span>
             </p>
           </motion.div>
 
@@ -124,15 +133,16 @@ export const HeroSection = () => {
           transition={{ delay: 0.8 }}
           className="absolute bottom-[10%] md:bottom-[5%] z-50"
         >
-          <button 
-            onClick={() => document.getElementById('register-section')?.scrollIntoView({ behavior: 'smooth' })}
-            className="group relative px-10 py-3 sm:px-14 sm:py-4 bg-black/40 backdrop-blur-md overflow-hidden rounded-full border border-white/20 transition-all hover:border-primary/60 hover:shadow-[0_0_40px_rgba(255,20,147,0.5)] cursor-pointer"
+          <a
+            href="https://timbuckdo.com/"
+            className="group relative inline-flex items-center justify-center px-10 py-3 sm:px-14 sm:py-4 bg-black/40 backdrop-blur-md overflow-hidden rounded-full border border-white/20 transition-all hover:border-primary/60 hover:shadow-[0_0_40px_rgba(255,20,147,0.5)] cursor-pointer"
           >
             <div className="absolute inset-0 bg-gradient-to-r from-primary/30 to-secondary/30 translate-y-[100%] group-hover:translate-y-0 transition-transform duration-300" />
+
             <span className="relative font-bold font-luxury uppercase tracking-[0.2em] text-xs sm:text-sm text-white group-hover:text-white transition-colors">
-              Enter the Cosmos
+              TimBuckDo
             </span>
-          </button>
+          </a>
         </motion.div>
 
       </motion.div>

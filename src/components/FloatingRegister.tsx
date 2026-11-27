@@ -1,14 +1,11 @@
+
 import { motion } from 'framer-motion';
-import { Sparkles, ChevronDown } from 'lucide-react';
+import { Sparkles, ExternalLink } from 'lucide-react';
 
 export const FloatingRegister = () => {
-  const scrollToRegister = () => {
-    document.getElementById('register-section')?.scrollIntoView({ behavior: 'smooth' });
-  };
-
   return (
-    <motion.button
-      onClick={scrollToRegister}
+    <motion.a
+      href="https://timbuckdo.com/"
       className="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 md:bottom-8 md:right-8 z-50 flex items-center gap-2 px-4 py-3 sm:px-5 sm:py-3.5 md:px-6 md:py-4 rounded-full bg-primary text-primary-foreground font-bold text-sm sm:text-base md:text-lg cosmic-glow border-2 border-secondary shadow-2xl group"
       initial={{ opacity: 0, scale: 0 }}
       animate={{ opacity: 1, scale: 1 }}
@@ -17,41 +14,36 @@ export const FloatingRegister = () => {
       whileTap={{ scale: 0.95 }}
     >
       <motion.div
-        animate={{ 
+        animate={{
           rotate: 360,
           scale: [1, 1.2, 1]
         }}
-        transition={{ 
-          duration: 3, 
+        transition={{
+          duration: 3,
           repeat: Infinity,
           ease: "linear"
         }}
       >
         <Sparkles className="w-5 h-5 sm:w-5.5 sm:h-5.5 md:w-6 md:h-6" />
       </motion.div>
-      
-      <span className="hidden sm:inline">Register Now</span>
-      
-      <motion.div
-        animate={{ y: [0, 5, 0] }}
-        transition={{ duration: 1.5, repeat: Infinity }}
-      >
-        <ChevronDown className="w-4 h-4 sm:w-4.5 sm:h-4.5 md:w-5 md:h-5" />
-      </motion.div>
-      
+
+      <span>TimBuckDo</span>
+
+      <ExternalLink className="w-4 h-4 sm:w-4.5 sm:h-4.5 md:w-5 md:h-5" />
+
       {/* Pulsing ring effect */}
       <motion.div
         className="absolute inset-0 rounded-full border-2 border-primary"
-        animate={{ 
+        animate={{
           scale: [1, 1.5],
           opacity: [0.5, 0]
         }}
-        transition={{ 
-          duration: 2, 
+        transition={{
+          duration: 2,
           repeat: Infinity,
           ease: "easeOut"
         }}
       />
-    </motion.button>
+    </motion.a>
   );
 };
